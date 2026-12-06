@@ -1,615 +1,280 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hakim Digima - Jasa Pembuatan Website Landing Page Termasuk Domain</title>
-  <meta name="description" content="Jasa pembuatan website landing page mobile-first, cepat diakses, termasuk domain, dan terintegrasi WhatsApp otomatis untuk UMKM, usaha lokal, dan pemula digital marketing bersama Hakim Digima." />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dapur Dimsum menyediakan dimsum ayam, mentai, udang, mix, dan frozen. Pesan praktis melalui WhatsApp.">
+  <meta name="theme-color" content="#FFFDF9">
+  <title>Dapur Dimsum | Dimsum Lezat, Praktis, dan Bikin Nagih</title>
   <style>
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease-out, padding 0.3s ease;
-    }
-    .faq-item.active .faq-answer {
-      max-height: 240px;
-      padding-top: 0.75rem;
-      padding-bottom: 1.25rem;
-    }
-    .faq-item.active .faq-icon {
-      transform: rotate(180deg);
+    /* PALET WARNA DAPUR DIMSUM: Putih Hangat #FFFDF9 | Cokelat Kopi #3E2723 | Oranye Terakota #E65100 */
+    :root{--orange:#E65100;--orange-dark:#BF360C;--cream:#FFFDF9;--cream2:#F5E8DC;--ink:#3E2723;--muted:#79645D;--white:#FFFDF9;--green:#198754;--shadow:0 18px 50px rgba(62,39,35,.12);--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px;height:auto;min-height:0;overflow-x:hidden}body{min-height:0;overflow-x:hidden;overflow-y:visible;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#FFFDF9}
+    a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}button{font:inherit}.container{width:min(1140px,calc(100% - 40px));margin:auto}
+    .top-note{background:#3E2723;color:#FFFDF9;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.04em}
+    header{position:relative;top:auto;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #EDE1D8}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px;letter-spacing:-.6px}.brand-mark{width:40px;height:40px;border-radius:14px;background:var(--orange);display:grid;place-items:center;color:#FFFDF9;font-size:21px;box-shadow:0 7px 18px #E6510040}.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700;margin-top:1px}
+    .nav-links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:650;color:#5f5148}.nav-links a:hover{color:var(--orange)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:999px;border:0;background:var(--orange);color:#FFFDF9;font-size:13px;font-weight:800;cursor:pointer;transition:.2s;box-shadow:0 8px 20px #E6510030}.btn:hover{background:var(--orange-dark);transform:translateY(-2px)}.btn-outline{background:transparent;color:var(--ink);border:1px solid #E4D4C8;box-shadow:none}.btn-outline:hover{background:var(--cream);color:var(--orange-dark)}.menu-toggle{display:none;background:none;border:0;font-size:25px;cursor:pointer}
+    .hero{background:var(--cream);overflow:hidden;position:relative;padding:74px 0 82px}.hero:before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:#F3E2D2;right:-170px;top:-180px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#FFFDF9;border:1px solid #EAD8CA;color:var(--orange-dark);padding:8px 13px;border-radius:99px;font-size:11px;font-weight:850;letter-spacing:1px;text-transform:uppercase}.eyebrow i{width:7px;height:7px;background:var(--orange);border-radius:50%}h1{font-size:clamp(40px,5.2vw,64px);line-height:1.04;letter-spacing:-2.8px;margin:22px 0 18px;max-width:600px}h1 span{color:var(--orange)}.hero-copy{font-size:16px;line-height:1.8;color:var(--muted);max-width:520px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:32px;color:#67584e;font-size:12px;font-weight:650}.hero-meta span{display:flex;align-items:center;gap:7px}.hero-photo{position:relative;padding:12px}.hero-photo img{height:450px;border-radius:30px;box-shadow:var(--shadow)}.photo-tag{position:absolute;left:-8px;bottom:35px;background:#FFFDF9;padding:15px 19px;border-radius:16px;box-shadow:var(--shadow);font-size:12px;font-weight:800}.photo-tag strong{display:block;color:var(--orange);font-size:19px;margin-top:3px}.photo-badge{position:absolute;right:-3px;top:30px;background:var(--orange);color:#FFFDF9;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;text-align:center;font-size:11px;font-weight:900;transform:rotate(10deg);border:5px solid var(--cream)}
+    section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{color:var(--orange-dark);font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.5px;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0;font-size:14px}
+    .products{background:#FFFDF9}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product-card{border:1px solid #EDE1D8;border-radius:20px;overflow:hidden;background:#FFFDF9;transition:.25s}.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.product-image{height:220px;position:relative;background:var(--cream2)}.product-image img{height:100%}.pill{position:absolute;top:14px;left:14px;background:#FFFDF9;color:var(--orange-dark);border-radius:99px;padding:7px 11px;font-size:10px;font-weight:850}.product-info{padding:19px}.product-info h3{margin:0 0 7px;font-size:17px}.product-info p{font-size:12px;line-height:1.6;color:var(--muted);min-height:40px;margin:0 0 15px}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}.price{font-weight:900;font-size:18px;color:var(--orange-dark)}.price small{display:block;font-size:10px;color:var(--muted);font-weight:600;margin-top:3px}.mini-btn{background:#FFFDF9;color:var(--orange-dark);border:1px solid #EDE1D8;border-radius:99px;padding:10px 13px;font-size:11px;font-weight:850;cursor:pointer;transition:.2s}.mini-btn:hover{background:var(--orange);color:#FFFDF9;border-color:var(--orange)}
+    .benefits{background:var(--cream)}.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.benefit{background:#FFFDF9;border:1px solid #EDE1D8;border-radius:18px;padding:24px 19px}.benefit-icon{width:46px;height:46px;border-radius:15px;background:var(--cream);display:grid;place-items:center;font-size:22px;margin-bottom:16px}.benefit h3{font-size:15px;margin:0 0 8px}.benefit p{font-size:12px;line-height:1.65;color:var(--muted);margin:0}
+    .promo{background:#3E2723;color:#FFFDF9;padding:65px 0}.promo-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.promo .kicker{color:#ffb77f}.promo h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1px;margin:10px 0}.promo p{color:#ddcfc5;font-size:14px;line-height:1.7;margin:0;max-width:600px}.promo .btn{white-space:nowrap}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:55px}.about-image img{height:390px;border-radius:25px}.about-copy h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.6px;line-height:1.1;margin:12px 0 18px}.about-copy p{color:var(--muted);font-size:14px;line-height:1.85}.about-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.about-points span{font-size:12px;font-weight:750}.about-points span:before{content:"✓";color:var(--orange);font-weight:900;margin-right:8px}
+    .reviews{background:#FFFDF9}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{background:#FFFDF9;border:1px solid #EDE1D8;border-radius:18px;padding:22px}.stars{color:#e99a36;letter-spacing:3px}.review p{font-size:13px;line-height:1.7;color:#65584f}.review strong{font-size:12px}
+    .faq-wrap{max-width:800px;margin:auto}.faq-item{border-bottom:1px solid #E8D9CE}.faq-q{width:100%;background:none;border:0;padding:20px 2px;text-align:left;display:flex;justify-content:space-between;gap:15px;font-weight:800;color:var(--ink);cursor:pointer}.faq-q span:last-child{color:var(--orange);font-size:20px;transition:transform .2s}.faq-a{display:none;color:var(--muted);font-size:13px;line-height:1.75;padding:0 30px 18px 2px}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+    .contact{background:var(--cream)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:stretch}.contact-card{background:#FFFDF9;border:1px solid #EDE1D8;border-radius:22px;padding:30px}.contact-card h3{font-size:22px;margin:0 0 10px}.contact-card p{color:var(--muted);font-size:13px;line-height:1.7}.contact-line{display:flex;gap:13px;align-items:center;margin:20px 0;font-size:13px}.contact-line b{display:block;margin-bottom:3px}.contact-line small{color:var(--muted)}.contact-symbol{width:42px;height:42px;border-radius:14px;background:var(--cream);display:grid;place-items:center;font-size:18px}.map-box{background:#EBD9C9;border-radius:22px;min-height:300px;overflow:hidden;border:1px solid #EDE1D8}.map-box iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+    footer{background:#3E2723;color:#FFFDF9;padding:42px 0 22px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer-brand p{max-width:340px;color:#cbbdb3;font-size:12px;line-height:1.8}.footer-col h4{font-size:13px;margin:0 0 15px}.footer-col a,.footer-col span{display:block;color:#cbbdb3;font-size:12px;margin:10px 0}.footer-col a:hover{color:#FFFDF9}.copyright{border-top:1px solid #5D4037;margin-top:30px;padding-top:18px;color:#bba99d;font-size:11px;text-align:center}
+    .floating-wa{position:fixed;right:22px;bottom:84px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;color:#FFFDF9;display:grid;place-items:center;box-shadow:0 9px 25px rgba(22,123,74,.38);transition:.2s}.floating-wa:hover{transform:scale(1.08);background:#20bd5a}.floating-wa svg{width:30px;height:30px;fill:#FFFDF9}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}
+    /* MODE GOOGLE SITES / IFRAME: biarkan dokumen mengikuti tinggi konten */
+    html,body{height:auto!important;min-height:0!important;overflow-x:hidden!important;overflow-y:visible!important}
+    .embed-mode header{position:relative;top:auto}
+    .embed-mode .reveal{opacity:1;transform:none}
+    .embed-mode{scroll-behavior:auto}
+    @media(max-width:850px){.nav-links{gap:15px}.nav-cta{display:none}.hero-grid{gap:25px}.hero-photo img{height:380px}.benefit-grid{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.container{width:min(100% - 32px,520px)}.nav{height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#FFFDF9;padding:18px 22px 22px;box-shadow:0 15px 20px #3E272312;flex-direction:column;align-items:stretch;gap:0}.nav-links.show{display:flex}.nav-links a{padding:12px 0;border-bottom:1px solid #F0E5DC}.hero{padding:48px 0 55px}.hero-grid{grid-template-columns:1fr;gap:24px}h1{font-size:43px;letter-spacing:-2px;margin-top:18px}.hero-copy{font-size:14px}.hero-photo{padding:4px 5px 18px}.hero-photo img{height:300px}.photo-tag{left:0;bottom:0}.photo-badge{right:0;top:18px;width:78px;height:78px}.hero-meta{gap:12px;font-size:11px}.hero-actions .btn{flex:1}section{padding:62px 0}.section-head{margin-bottom:27px}.product-grid{grid-template-columns:1fr 1fr;gap:12px}.product-image{height:150px}.product-info{padding:13px}.product-info h3{font-size:14px}.product-info p{font-size:11px;min-height:52px}.price{font-size:15px}.mini-btn{padding:9px;font-size:10px}.product-bottom{align-items:flex-start;flex-direction:column}.benefit-grid{gap:11px}.benefit{padding:18px 14px}.benefit h3{font-size:13px}.benefit p{font-size:11px}.promo-inner{display:block}.promo .btn{margin-top:22px}.about-grid{grid-template-columns:1fr;gap:28px}.about-image img{height:280px}.about-copy h2{font-size:34px}.review-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.contact-card{padding:23px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.floating-wa{width:52px;height:52px;right:15px;bottom:76px}.floating-wa svg{width:27px;height:27px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+    /* Sembunyikan badge bawaan Netlify jika berada di DOM utama */
+    [class*="netlify-badge"],
+    [id*="netlify-badge"],
+    a[href*="netlify.com/?utm_campaign=badge"],
+    a[href*="netlify.com/utm_campaign=badge"],
+    div[style*="z-index: 2147483647"] {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-700 selection:text-white">
-
-  <!-- Sticky Navbar -->
-  <header class="sticky top-0 z-40 bg-[#062452]/95 backdrop-blur border-b border-blue-900/80 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="inline-flex items-center select-none" aria-label="Hakim Digima">
-        <span class="font-extrabold text-lg sm:text-xl tracking-tight text-white">HAKIM</span>
-        <span class="font-extrabold text-lg sm:text-xl tracking-tight text-[#2589FF] ml-1.5">DIGIMA</span>
-      </a>
-
-      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-200">
-        <a href="#keunggulan" class="hover:text-sky-400 transition">Keunggulan</a>
-        <a href="#paket" class="hover:text-sky-400 transition">Paket Harga</a>
-        <a href="#kalkulator" class="hover:text-sky-400 transition">Kalkulator</a>
-        <a href="#alur-kerja" class="hover:text-sky-400 transition">Alur Kerja</a>
-        <a href="#faq" class="hover:text-sky-400 transition">FAQ</a>
+<body>
+  <div class="top-note">DIBUAT SEGAR DENGAN CITA RASA ISTIMEWA · PESAN MUDAH VIA WHATSAPP</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#beranda"><span class="brand-mark">🥟</span><span><span class="brand-name">DAPUR DIMSUM</span><small>HOMEMADE & DELICIOUS</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a>
       </nav>
-
-      <div class="flex items-center gap-2">
-        <a href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20mau%20konsultasi%20pembuatan%20website%20landing%20page%20yang%20sudah%20termasuk%20domain." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-full shadow-sm hover:shadow transition">
-          <i data-lucide="message-circle" class="w-4 h-4"></i>
-          <span>Konsultasi via WhatsApp</span>
-        </a>
-      </div>
+      <a class="btn nav-cta wa-link" href="#">Pesan Sekarang <span>↗</span></a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="relative overflow-hidden bg-gradient-to-b from-blue-50/80 via-white to-slate-50 pt-10 pb-16 sm:pt-16 sm:pb-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-7 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 bg-blue-100/80 border border-blue-200 text-blue-900 text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
-            <span class="w-2 h-2 rounded-full bg-blue-700 animate-pulse"></span>
-            Semua Paket Sudah Termasuk Domain
-          </div>
-
-          <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight mb-5">
-            Punya Produk Bagus? Ubah Pengunjung Jadi Pembeli Lewat <span class="text-blue-700">Landing Page</span> yang Jelas & Siap Jualan!
-          </h1>
-
-          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
-            Layanan pembuatan <em>landing page</em> dari <strong class="text-slate-800">Hakim Digima</strong> di <strong class="text-slate-800">Jl. Garuda Raya, Bojonggede</strong>. Semua paket sudah termasuk domain, dirancang <em>mobile-first</em>, ringan diakses di HP, dan langsung terhubung ke WhatsApp dengan format pesan otomatis.
-          </p>
-
-          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8">
-            <a href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20tertarik%20buat%20landing%20page%20termasuk%20domain%20dan%20ingin%20diskusi%20kebutuhan%20bisnis%20saya." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg shadow-emerald-600/20 hover:-translate-y-0.5 transition">
-              <i data-lucide="rocket" class="w-5 h-5"></i>
-              <span>Mulai Konsultasi Gratis</span>
-            </a>
-            <a href="#paket" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-bold text-base px-6 py-4 rounded-2xl border border-slate-200 transition">
-              <i data-lucide="globe" class="w-5 h-5 text-blue-700"></i>
-              <span>Lihat Paket Termasuk Domain</span>
-            </a>
-          </div>
-
-          <!-- Trust Badges -->
-          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-slate-200/80 max-w-xl mx-auto lg:mx-0">
-            <div>
-              <div class="font-extrabold text-base sm:text-lg text-blue-800">Mobile-First</div>
-              <p class="text-xs text-slate-500 mt-0.5">Nyaman di Layar HP</p>
-            </div>
-            <div>
-              <div class="font-extrabold text-base sm:text-lg text-emerald-700">Termasuk Domain</div>
-              <p class="text-xs text-slate-500 mt-0.5">Gratis di Semua Paket</p>
-            </div>
-            <div>
-              <div class="font-extrabold text-base sm:text-lg text-slate-900">Auto-WA CTA</div>
-              <p class="text-xs text-slate-500 mt-0.5">Pesan Terisi Otomatis</p>
-            </div>
-          </div>
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="eyebrow"><i></i> Camilan favorit keluarga</div>
+          <h1>Dimsum Lezat,<br>Praktis, dan <span>Bikin Nagih!</span></h1>
+          <p class="hero-copy">Nikmati kelezatan dimsum pilihan dengan cita rasa istimewa. Cocok untuk camilan keluarga, teman santai, maupun stok makanan praktis di rumah.</p>
+          <div class="hero-actions"><a class="btn wa-link" href="#">Pesan Sekarang <span>↗</span></a><a class="btn btn-outline" href="#produk">Lihat Menu <span>↓</span></a></div>
+          <div class="hero-meta"><span>✦ Pilihan menu beragam</span><span>✦ Praktis disajikan</span><span>✦ Order mudah</span></div>
         </div>
+        <div class="hero-photo reveal">
+          <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=85" alt="Hidangan dimsum kukus tersaji hangat">
+          <div class="photo-tag">Favorit pelanggan<strong>Dimsum pilihan!</strong></div>
+          <div class="photo-badge">FRESH<br>& TASTY<br>♡</div>
+        </div>
+      </div>
+    </section>
 
-        <!-- Hero Preview Card -->
-        <div class="lg:col-span-5">
-          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/70 border border-slate-200/70 relative">
-            <div class="absolute -top-3.5 right-6 bg-amber-400 text-slate-950 text-xs font-extrabold px-3.5 py-1 rounded-full shadow">
-              Senin – Sabtu • 09.00 – 17.00 WIB
-            </div>
+    <section class="products" id="produk">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Menu pilihan</div><h2>Temukan Dimsum Favoritmu</h2><p>Pilih menu yang paling kamu suka. Klik tombol pesan dan lanjutkan pemesanan langsung melalui WhatsApp.</p></div>
+        <div class="product-grid">
+          <article class="product-card reveal"><div class="product-image"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Dimsum ayam"><span class="pill">BEST SELLER</span></div><div class="product-info"><h3>Dimsum Ayam</h3><p>Dimsum ayam lembut dengan rasa gurih yang cocok dinikmati kapan saja.</p><div class="product-bottom"><div class="price">Rp25.000<small>Isi 10 pcs</small></div><button type="button" class="mini-btn order-product" data-product="Dimsum Ayam (Rp25.000 / 10 pcs)">Pesan Produk ↗</button></div></div></article>
+          <article class="product-card reveal"><div class="product-image"><img src="https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=700&q=80" alt="Dimsum mentai"><span class="pill">FAVORIT</span></div><div class="product-info"><h3>Dimsum Mentai</h3><p>Perpaduan dimsum dan saus mentai creamy untuk pencinta rasa spesial.</p><div class="product-bottom"><div class="price">Rp35.000<small>Isi 10 pcs</small></div><button type="button" class="mini-btn order-product" data-product="Dimsum Mentai (Rp35.000 / 10 pcs)">Pesan Produk ↗</button></div></div></article>
+          <article class="product-card reveal"><div class="product-image"><img src="https://images.unsplash.com/photo-1562802378-063ec186a863?auto=format&fit=crop&w=700&q=80" alt="Dimsum udang"><span class="pill">PILIHAN</span></div><div class="product-info"><h3>Dimsum Udang</h3><p>Menu dengan cita rasa seafood yang cocok untuk variasi camilan.</p><div class="product-bottom"><div class="price">Rp30.000<small>Isi 10 pcs</small></div><button type="button" class="mini-btn order-product" data-product="Dimsum Udang (Rp30.000 / 10 pcs)">Pesan Produk ↗</button></div></div></article>
+          <article class="product-card reveal"><div class="product-image"><img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=700&q=80" alt="Dimsum mix"><span class="pill">MIX MENU</span></div><div class="product-info"><h3>Dimsum Mix</h3><p>Beragam pilihan dalam satu paket, pas untuk dinikmati bersama.</p><div class="product-bottom"><div class="price">Rp30.000<small>Isi 10 pcs</small></div><button type="button" class="mini-btn order-product" data-product="Dimsum Mix (Rp30.000 / 10 pcs)">Pesan Produk ↗</button></div></div></article>
+          <article class="product-card reveal"><div class="product-image"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80" alt="Dimsum frozen"><span class="pill">STOK DI RUMAH</span></div><div class="product-info"><h3>Dimsum Frozen</h3><p>Praktis disimpan dan dimasak saat kamu ingin menikmati dimsum.</p><div class="product-bottom"><div class="price">Rp45.000<small>Isi 20 pcs</small></div><button type="button" class="mini-btn order-product" data-product="Dimsum Frozen (Rp45.000 / 20 pcs)">Pesan Produk ↗</button></div></div></article>
+          <article class="product-card reveal"><div class="product-image"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Paket dimsum keluarga"><span class="pill">PAKET HEMAT</span></div><div class="product-info"><h3>Paket Keluarga</h3><p>Paket pilihan untuk menemani waktu santai bersama keluarga.</p><div class="product-bottom"><div class="price">Hubungi kami<small>Untuk pilihan paket</small></div><button type="button" class="mini-btn order-product" data-product="Paket Keluarga">Tanya Paket ↗</button></div></div></article>
+        </div>
+      </div>
+    </section>
 
-            <div class="flex items-center gap-3.5 pb-5 mb-5 border-b border-slate-100">
-              <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
-                <i data-lucide="smartphone" class="w-6 h-6"></i>
-              </div>
-              <div>
-                <h2 class="font-bold text-slate-900 text-lg">Struktur Halaman Konversi</h2>
-                <p class="text-xs text-slate-500">Fokus menjawab keraguan calon pembeli</p>
-              </div>
-            </div>
+    <section class="benefits" id="keunggulan">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Kenapa memilih kami?</div><h2>Enak Dinikmati, Mudah Dipesan</h2><p>Kami ingin membuat pengalaman menikmati camilan jadi lebih praktis dan menyenangkan.</p></div>
+        <div class="benefit-grid">
+          <div class="benefit reveal"><div class="benefit-icon">🥢</div><h3>Menu Beragam</h3><p>Pilihan menu untuk menemani berbagai suasana dan selera.</p></div>
+          <div class="benefit reveal"><div class="benefit-icon">♡</div><h3>Dibuat dengan Perhatian</h3><p>Setiap produk disiapkan dengan perhatian pada rasa dan penyajian.</p></div>
+          <div class="benefit reveal"><div class="benefit-icon">⏱</div><h3>Praktis Disajikan</h3><p>Solusi camilan praktis untuk keluarga di rumah.</p></div>
+          <div class="benefit reveal"><div class="benefit-icon">💬</div><h3>Mudah Memesan</h3><p>Konsultasi menu dan pemesanan bisa dilakukan melalui WhatsApp.</p></div>
+        </div>
+      </div>
+    </section>
 
-            <ul class="space-y-4 text-sm">
-              <li class="flex items-start gap-3">
-                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5">
-                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
-                </div>
-                <div>
-                  <span class="font-bold text-slate-800 block">Sudah Termasuk Nama Domain</span>
-                  <span class="text-slate-500 text-xs">Alamat website bisnis tampil lebih kredibel untuk dibagikan ke pelanggan.</span>
-                </div>
-              </li>
-              <li class="flex items-start gap-3">
-                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5">
-                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
-                </div>
-                <div>
-                  <span class="font-bold text-slate-800 block">Katalog, Kalkulator & FAQ Interaktif</span>
-                  <span class="text-slate-500 text-xs">Membantu pelanggan memilih paket/varian tanpa harus tanya berulang.</span>
-                </div>
-              </li>
-              <li class="flex items-start gap-3">
-                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5">
-                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
-                </div>
-                <div>
-                  <span class="font-bold text-slate-800 block">Siap Dibagikan di Iklan & Bio Sosmed</span>
-                  <span class="text-slate-500 text-xs">Cocok untuk link bio Instagram, TikTok, Facebook, maupun WA broadcast.</span>
-                </div>
-              </li>
-            </ul>
+    <section class="promo">
+      <div class="container promo-inner reveal"><div><div class="kicker">Waktunya ngemil!</div><h2>Sudah Tahu Mau Pesan yang Mana?</h2><p>Lihat pilihan menu <span class="brand-name">Dapur Dimsum</span> dan tanyakan ketersediaan produk atau paket melalui WhatsApp.</p></div><a class="btn wa-link" href="#">Konsultasi & Pesan ↗</a></div>
+    </section>
 
-            <div class="mt-6 pt-5 border-t border-slate-100 bg-blue-50/70 rounded-2xl p-4 flex items-center justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-800 block">Paket + Domain Mulai</span>
-                <span class="text-xl font-extrabold text-slate-900">Rp 550.000</span>
-              </div>
-              <a href="#kalkulator" class="text-xs font-bold text-blue-800 bg-white hover:bg-blue-700 hover:text-white px-4 py-2.5 rounded-xl border border-blue-200 transition">
-                Hitung Estimasi &rarr;
-              </a>
-            </div>
+    <section id="tentang">
+      <div class="container about-grid">
+        <div class="about-image reveal"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1000&q=85" alt="Aneka dimsum untuk camilan keluarga"></div>
+        <div class="about-copy reveal"><div class="kicker">Cerita Dapur Dimsum</div><h2>Lebih dari Sekadar Camilan</h2><p>Dapur Dimsum hadir untuk menemani momen santai kamu dengan pilihan dimsum yang praktis dan menggugah selera. Kami menyediakan beberapa pilihan menu yang bisa dinikmati sendiri maupun bersama keluarga.</p><p>Ingin tahu menu yang tersedia atau melakukan pemesanan? Tim kami siap membantu melalui WhatsApp.</p><div class="about-points"><span>Pilihan menu variatif</span><span>Cocok untuk keluarga</span><span>Informasi jelas</span><span>Pemesanan praktis</span></div></div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Cerita pelanggan</div><h2>Apa Kata Mereka tentang Dapur Dimsum</h2><p>Pengalaman pelanggan menikmati camilan hangat maupun stok frozen di rumah.</p></div>
+        <div class="review-grid">
+          <div class="review reveal"><div class="stars">★★★★★</div><p>“Dimsum ayamnya lembut dan gurih, anak-anak di rumah langsung suka sejak pertama coba.”</p><strong>Rina W. · Bojonggede</strong></div>
+          <div class="review reveal"><div class="stars">★★★★★</div><p>“Varian mentainya pas, tidak bikin enek, dan pemesanan lewat WhatsApp juga cepat dibalas.”</p><strong>Dimas A. · Cibinong</strong></div>
+          <div class="review reveal"><div class="stars">★★★★★</div><p>“Selalu nyetok dimsum frozen di kulkas buat teman ngopi atau camilan mendadak di rumah.”</p><strong>Nadia P. · Depok</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container"><div class="section-head reveal"><div class="kicker">Butuh informasi?</div><h2>Pertanyaan yang Sering Ditanyakan</h2><p>Informasi singkat sebelum kamu melakukan pemesanan.</p></div>
+        <div class="faq-wrap">
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Apakah tersedia produk frozen? <span>+</span></button><div class="faq-a">Ya, tersedia pilihan Dimsum Frozen pada menu. Silakan hubungi kami untuk memastikan stok dan detail penyimpanan.</div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Bagaimana cara melakukan pemesanan? <span>+</span></button><div class="faq-a">Pilih produk yang diinginkan, klik tombol pesan, lalu kirim pesan otomatis melalui WhatsApp untuk konfirmasi.</div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Apakah melayani pembelian dalam jumlah banyak? <span>+</span></button><div class="faq-a">Silakan hubungi kami untuk menanyakan pesanan dalam jumlah banyak dan pilihan paket yang tersedia.</div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Bagaimana cara penyimpanan produk frozen? <span>+</span></button><div class="faq-a">Ikuti petunjuk penyimpanan dan tanggal kedaluwarsa yang tercantum pada kemasan produk.</div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Apakah tersedia layanan pengiriman? <span>+</span></button><div class="faq-a">Hubungi kami untuk memeriksa jangkauan pengiriman, biaya, dan estimasi waktu ke lokasi kamu.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="container"><div class="section-head reveal"><div class="kicker">Hubungi kami</div><h2>Yuk, Pesan Dimsum Favoritmu!</h2><p>Tim <span class="brand-name">Dapur Dimsum</span> siap membantu menjawab pertanyaan dan menerima pesanan kamu.</p></div>
+        <div class="contact-grid">
+          <div class="contact-card reveal"><h3>Kontak <span class="brand-name">Dapur Dimsum</span></h3><p>Silakan hubungi kami untuk informasi menu, stok, harga, dan pemesanan.</p>
+            <div class="contact-line"><div class="contact-symbol">☎</div><div><b>WhatsApp</b><small id="displayPhone"></small></div></div>
+            <div class="contact-line"><div class="contact-symbol">⌖</div><div><b>Alamat</b><small id="displayAddress"></small></div></div>
+            <div class="contact-line"><div class="contact-symbol">◷</div><div><b>Jam Operasional</b><small id="displayHours"></small></div></div>
+            <a class="btn wa-link" href="#">Chat WhatsApp Sekarang ↗</a>
+          </div>
+          <div class="map-box reveal">
+            <iframe title="Lokasi Dapur Dimsum Bojonggede" src="https://maps.google.com/maps?q=Jl.%20Garuda%20Raya,%20Kec.%20Bojonggede,%20Kab.%20Bogor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Keunggulan Section -->
-  <section id="keunggulan" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Keunggulan Hakim Digima</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Dibuat Agar Mudah Dipahami & Menghasilkan Chat</h2>
-        <p class="text-sm sm:text-base text-slate-600 mt-2">Bukan sekadar pajangan digital, tapi halaman promosi yang terstruktur untuk memandu calon pembeli beraksi.</p>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-2xl bg-blue-700 text-white flex items-center justify-center mb-4">
-            <i data-lucide="smartphone" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Mobile-First & Ringan</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Dioptimalkan untuk layar smartphone agar tata letak tetap rapi, tombol mudah ditekan, dan cepat terbuka.</p>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center mb-4">
-            <i data-lucide="mouse-pointer-click" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Fokus Konversi & WA Otomatis</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Setiap tombol CTA menyusun pesan WhatsApp sesuai paket, produk, atau estimasi yang dipilih pengunjung.</p>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-2xl bg-amber-500 text-white flex items-center justify-center mb-4">
-            <i data-lucide="list-checks" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Struktur Konten Terarah</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Urutan bagian dirancang runtut: masalah & solusi, keunggulan, penawaran/katalog, bukti sosial, hingga FAQ.</p>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 hover:shadow-md transition">
-          <div class="w-12 h-12 rounded-2xl bg-[#062452] text-sky-300 flex items-center justify-center mb-4">
-            <i data-lucide="heart-handshake" class="w-6 h-6"></i>
-          </div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Pendampingan Ramah Pemula</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Penjelasan bahasa yang sederhana tanpa istilah teknis rumit—cocok untuk UMKM maupun pemula digital marketing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Paket Pembuatan Landing Page Section -->
-  <section id="paket" class="py-16 sm:py-20 bg-slate-50">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Semua Paket Sudah Termasuk Domain</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Paket Pembuatan Landing Page</h2>
-        <p class="text-sm sm:text-base text-slate-600 mt-2">Pilih paket yang sesuai dengan kebutuhan promosi dan fitur halaman usaha Anda.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- Paket 1 -->
-        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
-          <div>
-            <span class="inline-block bg-blue-50 text-blue-800 text-[11px] font-bold px-3 py-1 rounded-full mb-3">Termasuk Domain • Siap Mulai</span>
-            <h3 class="font-extrabold text-xl text-slate-900">Paket Starter + Domain</h3>
-            <p class="text-xs text-slate-500 mt-1">1 Halaman Landing Page Promo / Produk + Domain</p>
-            <div class="my-5 pb-5 border-b border-slate-100">
-              <span class="text-3xl font-extrabold text-slate-900">Rp 550.000</span>
-              <span class="text-xs font-medium text-slate-500 block mt-0.5">Sudah termasuk domain • Estimasi 2–3 hari kerja</span>
-            </div>
-            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Sudah Termasuk Nama Domain</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> 1 Halaman Responsif HP & Desktop</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Tombol CTA & Floating WhatsApp Otomatis</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Bagian Keunggulan, Harga & FAQ + 2x Revisi</li>
-            </ul>
-          </div>
-          <a href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20ingin%20pesan%20*Paket%20Starter%20+%20Domain%20(Rp%20550.000)*%20untuk%20landing%20page%20usaha%20saya." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-[#062452] hover:bg-blue-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
-            <span>Pilih Paket Ini</span>
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-          </a>
-        </div>
-
-        <!-- Paket 2 -->
-        <div class="bg-white rounded-3xl p-6 sm:p-7 border-2 border-blue-700 shadow-lg relative flex flex-col justify-between">
-          <div>
-            <span class="inline-block bg-blue-700 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-3">Paling Diminati • Termasuk Domain</span>
-            <h3 class="font-extrabold text-xl text-slate-900">Paket Bisnis / UMKM + Domain</h3>
-            <p class="text-xs text-slate-500 mt-1">Landing Page Lengkap + Fitur Interaktif + Domain</p>
-            <div class="my-5 pb-5 border-b border-slate-100">
-              <span class="text-3xl font-extrabold text-slate-900">Rp 850.000</span>
-              <span class="text-xs font-medium text-slate-500 block mt-0.5">Sudah termasuk domain • Estimasi 3–5 hari kerja</span>
-            </div>
-            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Sudah Termasuk Domain & Koneksi Aktif</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Filter Kategori / Kalkulator Estimasi</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Pesan WA Otomatis per Paket/Varian</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Optimasi SEO Dasar & 3x Revisi</li>
-            </ul>
-          </div>
-          <a href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20ingin%20pesan%20*Paket%20Bisnis%20/%20UMKM%20+%20Domain%20(Rp%20850.000)*%20untuk%20landing%20page%20usaha%20saya." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
-            <span>Pilih Paket Ini</span>
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-          </a>
-        </div>
-
-        <!-- Paket 3 -->
-        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
-          <div>
-            <span class="inline-block bg-amber-100 text-amber-900 text-[11px] font-bold px-3 py-1 rounded-full mb-3">Lengkap + Domain & Deploy</span>
-            <h3 class="font-extrabold text-xl text-slate-900">Paket Custom + Domain & Deploy</h3>
-            <p class="text-xs text-slate-500 mt-1">Desain Kustom + Domain + Deploy Hosting Penuh</p>
-            <div class="my-5 pb-5 border-b border-slate-100">
-              <span class="text-3xl font-extrabold text-slate-900">Rp 1.150.000</span>
-              <span class="text-xs font-medium text-slate-500 block mt-0.5">Sudah termasuk domain • Estimasi 4–7 hari kerja</span>
-            </div>
-            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Sudah Termasuk Domain & Konfigurasi DNS</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Tata Letak & Fitur Kustom Sesuai Kebutuhan</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Deploy Hosting & Cek Tampilan Lintas Perangkat</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i> Panduan Mandiri Update Konten & 4x Revisi</li>
-            </ul>
-          </div>
-          <a href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20ingin%20pesan%20*Paket%20Custom%20+%20Domain%20&%20Deploy%20(Rp%201.150.000)*." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-[#062452] hover:bg-blue-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
-            <span>Pilih Paket Ini</span>
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Kalkulator Estimasi Proyek Section -->
-  <section id="kalkulator" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <div class="bg-gradient-to-br from-[#062452] to-blue-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl">
-        <div class="grid md:grid-cols-12 gap-8 items-center">
-          <div class="md:col-span-6">
-            <span class="inline-block bg-white/15 text-amber-300 text-xs font-bold px-3 py-1 rounded-full mb-3">Kalkulator Estimasi</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">Simulasi Biaya Pembuatan Landing Page</h2>
-            <p class="text-sm text-slate-300 leading-relaxed mb-4">
-              Semua paket sudah termasuk domain. Pilih paket utama dan centang tambahan opsional jika Anda membutuhkan bantuan copywriting promo atau revisi ekstra.
-            </p>
-            <div class="flex items-center gap-2 text-xs text-sky-200 font-medium">
-              <i data-lucide="globe" class="w-4 h-4 text-amber-300 shrink-0"></i>
-              <span>Sudah termasuk domain pada setiap pilihan paket utama.</span>
-            </div>
-          </div>
-
-          <div class="md:col-span-6 bg-white text-slate-800 rounded-2xl p-6 shadow-lg">
-            <div class="space-y-4">
-              <div>
-                <label for="pkg-select" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Pilih Paket Utama (Termasuk Domain)</label>
-                <select id="pkg-select" class="w-full rounded-xl border border-slate-300 px-3.5 py-3 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-700">
-                  <option value="550000" data-name="Paket Starter + Domain">Paket Starter + Domain (Rp 550.000)</option>
-                  <option value="850000" data-name="Paket Bisnis / UMKM + Domain" selected>Paket Bisnis / UMKM + Domain (Rp 850.000)</option>
-                  <option value="1150000" data-name="Paket Custom + Domain & Deploy">Paket Custom + Domain & Deploy (Rp 1.150.000)</option>
-                </select>
-              </div>
-
-              <div>
-                <span class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Tambahan Opsional</span>
-                <div class="space-y-2 text-sm">
-                  <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
-                    <span class="flex items-center gap-2 font-medium text-slate-700">
-                      <input type="checkbox" id="addon-copy" value="100000" data-label="Copywriting Promo" class="rounded text-blue-700 focus:ring-blue-700" />
-                      <span>Copywriting Promo</span>
-                    </span>
-                    <span class="text-xs font-bold text-slate-900">+Rp 100.000</span>
-                  </label>
-
-                  <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
-                    <span class="flex items-center gap-2 font-medium text-slate-700">
-                      <input type="checkbox" id="addon-revision" value="50000" data-label="Revisi Tambahan" class="rounded text-blue-700 focus:ring-blue-700" />
-                      <span>Revisi Tambahan</span>
-                    </span>
-                    <span class="text-xs font-bold text-slate-900">+Rp 50.000</span>
-                  </label>
-                </div>
-              </div>
-
-              <div class="bg-blue-50 rounded-xl p-4 border border-blue-100 flex items-center justify-between">
-                <div>
-                  <span class="text-xs font-semibold text-slate-500 block">Estimasi Total</span>
-                  <span id="est-total" class="text-2xl font-extrabold text-blue-800">Rp 850.000</span>
-                </div>
-                <span class="text-[11px] font-bold bg-blue-100 text-blue-800 px-2.5 py-1 rounded-lg">Include Domain</span>
-              </div>
-
-              <a id="est-wa-btn" href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20mau%20konsultasi%20estimasi%20*Paket%20Bisnis%20/%20UMKM%20+%20Domain*%20tanpa%20tambahan%20(Estimasi%20Rp%20850.000)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow transition">
-                <i data-lucide="send" class="w-4 h-4"></i>
-                <span>Kirim Detail ke WhatsApp</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Alur Kerja & Testimoni Section -->
-  <section id="alur-kerja" class="py-16 sm:py-20 bg-slate-50">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Proses Terstruktur</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">3 Langkah Pengerjaan Landing Page</h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6 mb-20">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80">
-          <div class="w-10 h-10 rounded-xl bg-[#062452] text-white font-extrabold flex items-center justify-center mb-4">1</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Diskusi Kebutuhan & Nama Domain</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Kita bahas target pembeli, keunggulan produk/jasa, pilihan nama domain, serta materi foto dan teks yang Anda miliki.</p>
-        </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80">
-          <div class="w-10 h-10 rounded-xl bg-blue-700 text-white font-extrabold flex items-center justify-center mb-4">2</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Penyusunan Draft & Desain Responsif</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Halaman disusun dengan tata letak modern yang enak dibaca di HP, lengkap dengan tombol WhatsApp terarah dan fitur interaktif.</p>
-        </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80">
-          <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-extrabold flex items-center justify-center mb-4">3</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2">Revisi, Koneksi Domain & Publikasi</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Setelah Anda meninjau draft dan melakukan revisi, domain dihubungkan dan halaman siap dipublikasikan ke calon pelanggan.</p>
-        </div>
-      </div>
-
-      <!-- Testimoni -->
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Dampak Nyata Bagi Usaha</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Cerita Pelaku Usaha & Klien</h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
-          <div class="flex items-center gap-1 text-amber-400 mb-3">
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-          </div>
-          <p class="text-sm text-slate-600 italic mb-4">"Landing page Dapur Dimsum bikin menu dan tombol pemesanan langsung ke WhatsApp jadi jauh lebih rapi. Pelanggan baru lebih mudah order dan kirim lokasi."</p>
-          <div>
-            <p class="font-bold text-sm text-slate-900">Dapur Dimsum</p>
-            <p class="text-xs text-slate-500">Jl. Garuda Raya, Kec. Bojonggede, Kab. Bogor</p>
-          </div>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
-          <div class="flex items-center gap-1 text-amber-400 mb-3">
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-          </div>
-          <p class="text-sm text-slate-600 italic mb-4">"Adanya kalkulator estimasi biaya dan daftar paket yang jelas di halaman BersihKilat Laundry sangat membantu warga sekitar menghitung cucian sebelum chat jemputan."</p>
-          <div>
-            <p class="font-bold text-sm text-slate-900">BersihKilat Laundry</p>
-            <p class="text-xs text-slate-500">Jl. Garuda Raya, Kec. Bojonggede, Kab. Bogor</p>
-          </div>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
-          <div class="flex items-center gap-1 text-amber-400 mb-3">
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
-          </div>
-          <p class="text-sm text-slate-600 italic mb-4">"Tampilannya rapi di HP, pilih ukuran atau varian langsung masuk ke format chat WA, dan penjelasannya enak diikuti buat kami yang ingin alur order lebih praktis."</p>
-          <div>
-            <p class="font-bold text-sm text-slate-900">Toko Produk & Fashion</p>
-            <p class="text-xs text-slate-500">Penjual Produk Ritel • Jabodetabek</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Accordion Section -->
-  <section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6">
-      <div class="text-center mb-10">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Pertanyaan Umum</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">FAQ Pembuatan Landing Page</h2>
-      </div>
-
-      <div class="space-y-3" id="faq-container">
-        <div class="faq-item active bg-slate-50 border border-slate-200 rounded-2xl px-5">
-          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
-            <span>Apakah semua paket sudah termasuk nama domain?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
-          </button>
-          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
-            Ya, seluruh paket pembuatan landing page di Hakim Digima sudah termasuk nama domain untuk masa aktif tahun pertama (ekstensi domain standar sesuai kesepakatan saat konsultasi).
-          </div>
-        </div>
-
-        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl px-5">
-          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
-            <span>Apa saja data atau materi yang perlu saya siapkan?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
-          </button>
-          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
-            Anda cukup menyiapkan nama usaha, deskripsi singkat produk/jasa, keunggulan utama, daftar harga/paket, nomor WhatsApp aktif, alamat/area layanan, serta foto produk (jika belum ada naskah promosi, bisa dibantu lewat tambahan <em>Copywriting Promo</em>).
-          </div>
-        </div>
-
-        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl px-5">
-          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
-            <span>Berapa lama proses pengerjaan landing page?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
-          </button>
-          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
-            Rata-rata pengerjaan memakan waktu <strong>2 hingga 7 hari kerja</strong> tergantung kompleksitas paket, kelengkapan materi dari Anda, ketersediaan domain, serta proses revisi.
-          </div>
-        </div>
-
-        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl px-5">
-          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
-            <span>Bagaimana aturan revisi dan kepemilikan halaman/file?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
-          </button>
-          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
-            Setiap paket sudah termasuk jatah revisi sesuai ketentuan paket (penyesuaian teks, warna, harga, atau tautan CTA). Setelah proyek selesai dan dilunasi, kode/halaman milik Anda dan dapat di-update di kemudian hari.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-[#062452] text-slate-200 pt-14 pb-24 sm:pb-14">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-blue-900">
-        <div>
-          <div class="mb-4">
-            <div class="inline-flex items-center select-none">
-              <span class="font-extrabold text-xl tracking-tight text-white">HAKIM</span>
-              <span class="font-extrabold text-xl tracking-tight text-[#2589FF] ml-1.5">DIGIMA</span>
-            </div>
-            <span class="block text-[11px] text-sky-300 mt-1">hakimdigima.com</span>
-          </div>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            Solusi <em>landing page</em> praktis, responsif, termasuk domain, dan terintegrasi WhatsApp untuk membantu UMKM serta pelaku usaha meningkatkan kepercayaan dan penjualan.
-          </p>
-        </div>
-
-        <div>
-          <h3 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Lokasi & Jam Layanan</h3>
-          <ul class="space-y-3 text-sm text-slate-300">
-            <li class="flex items-start gap-2.5">
-              <i data-lucide="map-pin" class="w-4 h-4 text-sky-400 shrink-0 mt-1"></i>
-              <span>Jl. Garuda Raya, Kec. Bojonggede, Kab. Bogor, Jawa Barat</span>
-            </li>
-            <li class="flex items-center gap-2.5">
-              <i data-lucide="clock" class="w-4 h-4 text-sky-400 shrink-0"></i>
-              <span>Senin – Sabtu: 09.00 – 17.00 WIB</span>
-            </li>
-            <li class="flex items-center gap-2.5">
-              <i data-lucide="phone" class="w-4 h-4 text-sky-400 shrink-0"></i>
-              <a href="https://wa.me/6281919206123" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">+62 819-1920-6123</a>
-            </li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Cakupan Layanan</h3>
-          <p class="text-sm text-slate-300 leading-relaxed mb-4">
-            Melayani area Jabodetabek serta online untuk klien di seluruh Indonesia.
-          </p>
-          <a href="https://maps.google.com/?q=Jl.+Garuda+Raya,+Bojonggede,+Kabupaten+Bogor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold text-sky-300 hover:text-white">
-            <i data-lucide="navigation" class="w-4 h-4"></i>
-            <span>Lihat Lokasi di Google Maps &rarr;</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3">
-        <p>&copy; 2026 Hakim Digima (hakimdigima.com). Hak Cipta Dilindungi.</p>
-        <p>Landing Page Jelas & Siap Jualan.</p>
-      </div>
-    </div>
+  <footer>
+    <div class="container"><div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="#beranda"><span class="brand-mark">🥟</span><span><span class="brand-name">DAPUR DIMSUM</span><small style="color:#cbbdb3">HOMEMADE & DELICIOUS</small></span></a><p>Teman camilan praktis untuk momen santai bersama keluarga. Pilih menu favorit dan pesan dengan mudah melalui WhatsApp.</p></div>
+      <div class="footer-col"><h4>Navigasi</h4><a href="#beranda">Beranda</a><a href="#produk">Menu Produk</a><a href="#tentang">Tentang Kami</a><a href="#faq">FAQ</a></div>
+      <div class="footer-col"><h4>Hubungi Kami</h4><a class="wa-link" href="#">WhatsApp</a><span id="footerIg"></span><span id="footerAddress"></span></div>
+    </div><div class="copyright">© <span id="year"></span> <span class="brand-name">Dapur Dimsum</span>. Semua hak dilindungi.</div></div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="https://wa.me/6281919206123?text=Halo%20Hakim%20Digima,%20saya%20mau%20tanya%20jasa%20pembuatan%20landing%20page%20termasuk%20domain." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Hakim Digima" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-4 py-3.5 rounded-full shadow-xl shadow-slate-950/30 hover:scale-105 transition">
-    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.9-5.33 11.9-11.9 0-3.18-1.24-6.17-3.46-8.42zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+  <a class="floating-wa wa-link" href="#" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.54 1.74 6.52L3 29l6.66-1.72A12.92 12.92 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.8c-2.06 0-4.08-.55-5.84-1.6l-.42-.25-3.95 1.02 1.05-3.85-.27-.44A10.74 10.74 0 0 1 5.2 16c0-5.96 4.84-10.8 10.8-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.96-4.84 10.8-10.8 10.8zm5.92-8.09c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.52-.16-.74.16-.22.32-.85 1.06-1.04 1.28-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.05-.41-.03-.57-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.32-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.37c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.13-.3-.21-.62-.37z"/>
     </svg>
-    <span class="hidden sm:inline">Chat WhatsApp</span>
   </a>
 
   <script>
-    // Inisialisasi ikon Lucide
-    lucide.createIcons();
+    // Deteksi saat halaman ditampilkan di dalam embed/iframe Google Sites.
+    try { if (window.self !== window.top) document.documentElement.classList.add("embed-mode"); } catch (_) { document.documentElement.classList.add("embed-mode"); }
 
-    // Kalkulator Estimasi Proyek
-    const pkgSelect = document.getElementById('pkg-select');
-    const addonCopy = document.getElementById('addon-copy');
-    const addonRevision = document.getElementById('addon-revision');
-    const estTotal = document.getElementById('est-total');
-    const estWaBtn = document.getElementById('est-wa-btn');
+    // ================== KONFIGURASI MUDAH DIEDIT ==================
+    const WHATSAPP_NUMBER = "6281919206123"; // Tanpa tanda + atau spasi
+    const BUSINESS_NAME = "Dapur Dimsum";
+    const DISPLAY_PHONE = "+62 819-1920-6123";
+    const BUSINESS_ADDRESS = "Jl. Garuda Raya, Kec. Bojonggede, Kab. Bogor";
+    const BUSINESS_HOURS = "Senin–Sabtu · 08.00–17.00 WIB";
+    const INSTAGRAM_HANDLE = "@dapur_dimsum";
+    // =============================================================
 
-    function formatRupiah(angka) {
-      return 'Rp ' + angka.toLocaleString('id-ID');
+    function sanitizeWaNumber(num) {
+      return String(num || "").replace(/\D+/g, "");
     }
 
-    function updateEstimate() {
-      const basePrice = parseInt(pkgSelect.value, 10) || 550000;
-      const pkgName = pkgSelect.options[pkgSelect.selectedIndex].getAttribute('data-name');
-      let total = basePrice;
-      const addons = [];
-
-      if (addonCopy.checked) {
-        total += parseInt(addonCopy.value, 10);
-        addons.push(addonCopy.getAttribute('data-label'));
-      }
-      if (addonRevision.checked) {
-        total += parseInt(addonRevision.value, 10);
-        addons.push(addonRevision.getAttribute('data-label'));
-      }
-
-      estTotal.textContent = formatRupiah(total);
-
-      const addonText = addons.length > 0 ? `dengan tambahan *${addons.join(' & ')}*` : 'tanpa tambahan';
-      const message = `Halo Hakim Digima, saya mau konsultasi estimasi *${pkgName}* ${addonText} (Estimasi total: *${formatRupiah(total)}*). Mohon info langkah selanjutnya.`;
-      estWaBtn.href = `https://wa.me/6281919206123?text=${encodeURIComponent(message)}`;
+    function whatsappUrl(message) {
+      const cleanNumber = sanitizeWaNumber(WHATSAPP_NUMBER);
+      return "https://wa.me/" + cleanNumber + "?text=" + encodeURIComponent(message);
     }
 
-    pkgSelect.addEventListener('change', updateEstimate);
-    addonCopy.addEventListener('change', updateEstimate);
-    addonRevision.addEventListener('change', updateEstimate);
+    document.querySelectorAll(".brand-name").forEach(el => {
+      el.textContent = BUSINESS_NAME;
+    });
+    const displayPhoneEl = document.getElementById("displayPhone");
+    const displayAddressEl = document.getElementById("displayAddress");
+    const displayHoursEl = document.getElementById("displayHours");
+    const footerIgEl = document.getElementById("footerIg");
+    const footerAddressEl = document.getElementById("footerAddress");
 
-    // Accordion FAQ
-    const faqTriggers = document.querySelectorAll('.faq-trigger');
-    faqTriggers.forEach(trigger => {
-      trigger.addEventListener('click', () => {
-        const item = trigger.parentElement;
-        const isActive = item.classList.contains('active');
+    if (displayPhoneEl) displayPhoneEl.textContent = DISPLAY_PHONE;
+    if (displayAddressEl) displayAddressEl.textContent = BUSINESS_ADDRESS;
+    if (displayHoursEl) displayHoursEl.textContent = BUSINESS_HOURS;
+    if (footerIgEl) footerIgEl.textContent = "Instagram: " + INSTAGRAM_HANDLE;
+    if (footerAddressEl) footerAddressEl.textContent = "Alamat: " + BUSINESS_ADDRESS;
 
-        document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
-        if (!isActive) {
-          item.classList.add('active');
-        }
+    const generalWaMessage = `Halo ${BUSINESS_NAME}, saya ingin bertanya mengenai menu dan pemesanan dimsum. Boleh minta info stok serta cara pemesanannya?`;
+    document.querySelectorAll(".wa-link").forEach(link => {
+      link.href = whatsappUrl(generalWaMessage);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    });
+
+    document.querySelectorAll(".order-product").forEach(button => {
+      button.addEventListener("click", () => {
+        const productName = button.dataset.product || "menu dimsum";
+        const message = `Halo ${BUSINESS_NAME}, saya ingin memesan *${productName}*. Apakah stoknya tersedia?`;
+        window.open(whatsappUrl(message), "_blank", "noopener,noreferrer");
       });
     });
 
-    updateEstimate();
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("show");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.textContent = "☰";
+    }));
+
+    document.querySelectorAll(".faq-q").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.parentElement;
+        const isOpen = item.classList.toggle("open");
+        button.setAttribute("aria-expanded", String(isOpen));
+      });
+    });
+
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    } else {
+      document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
+    }
+
+    // Bersihkan badge bawaan Netlify jika muncul di DOM utama
+    const removeNetlifyBadge = () => {
+      document.querySelectorAll("body > div, body > a").forEach(el => {
+        if (el.classList && el.classList.contains("floating-wa")) return;
+        const text = (el.textContent || "").toLowerCase();
+        if (text.includes("powered by netlify")) {
+          el.style.setProperty("display", "none", "important");
+        }
+      });
+    };
+    window.addEventListener("DOMContentLoaded", removeNetlifyBadge);
+    if ("MutationObserver" in window && document.body) {
+      new MutationObserver(removeNetlifyBadge).observe(document.body, { childList: true, subtree: true });
+    }
+    setTimeout(removeNetlifyBadge, 800);
   </script>
 </body>
 </html>
